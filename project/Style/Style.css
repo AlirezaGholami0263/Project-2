@@ -1,0 +1,60 @@
+header{
+    text-align: center;
+    font-family: Vazirmatn FD;
+}
+nav{
+    position: sticky;
+    top: 0;
+}
+menu{
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    background-color: rgba(144, 238, 144, .7);
+    padding: 15px 0;
+    direction: rtl;
+    border-radius: 5px;
+    margin: 30px;
+}
+a{
+    font-family: Vazirmatn FD;
+    text-decoration: none;
+    color: red;
+    font-weight: bold;
+}
+a:hover{
+    color: rgba(255, 0, 0,.5);
+    text-shadow: 5px 5px 5px rgba(0, 0, 0,.5);
+}
+main{
+    display: flex;
+    margin:30px ;
+    gap: 20px;
+}
+section{
+    display: flex;
+    flex: 1;
+    gap: 20px ;
+    justify-content: flex-end;
+    align-items: center;
+    border: 1px solid lightgreen;
+    border-radius: 5px;
+    color: red;
+    background-color: lightgreen;
+    direction: rtl;
+    font-family: Vazirmatn FD;
+    padding: 5px;
+}
+div.dbutton{
+    display: flex;
+    gap: 15px ;
+    padding: 5px;
+}
+button.sbutton{
+    padding: 20px 50px;
+}
+div>button.bbutton{
+    padding: 15px 50px;
+    width: 100%;
+}
+
